@@ -4,7 +4,7 @@
 require github [ user='mangowm' ] meson
 
 SUMMARY="Wayland compositor based on dwl and scenefx"
-HOMEPAGE="https://github.com"
+HOMEPAGE="https://mangowm.github.io/"
 
 LICENCES="GPL-3"
 SLOT="0"
